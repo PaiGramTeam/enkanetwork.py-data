@@ -8,7 +8,6 @@
         "skills": [
             10024,
             10018,
-            10013,
             10019
         ],
         "talents": [
@@ -829,7 +828,6 @@
         "skills": [
             10411,
             10412,
-            10413,
             10415
         ],
         "talents": [
@@ -2110,7 +2108,6 @@
         "skills": [
             30501,
             30502,
-            30506,
             30505
         ],
         "talents": [
@@ -2151,7 +2148,6 @@
         "skills": [
             11071,
             11072,
-            11076,
             11075
         ],
         "talents": [
@@ -2905,6 +2901,46 @@
         "skills": [],
         "talents": []
     },
+    "10000136": {
+        "nameTextMapHash": 2607187986,
+        "iconName": "UI_AvatarIcon_Mitya",
+        "sideIconName": "UI_AvatarIcon_Side_Mitya",
+        "qualityType": "QUALITY_ORANGE",
+        "costElemType": "Electric",
+        "skills": [
+            11361,
+            11362,
+            11364
+        ],
+        "talents": [
+            1361,
+            1362,
+            1363,
+            1364,
+            1365,
+            1366
+        ]
+    },
+    "10000137": {
+        "nameTextMapHash": 3993177338,
+        "iconName": "UI_AvatarIcon_Valeriy",
+        "sideIconName": "UI_AvatarIcon_Side_Valeriy",
+        "qualityType": "QUALITY_PURPLE",
+        "costElemType": "Electric",
+        "skills": [
+            30601,
+            30602,
+            30605
+        ],
+        "talents": [
+            1371,
+            1372,
+            1373,
+            1374,
+            1375,
+            1376
+        ]
+    },
     "10000140": {
         "nameTextMapHash": 1692132714,
         "iconName": "UI_AvatarIcon_Vodyanitsa",
@@ -2934,8 +2970,6 @@
         "skills": [
             11431,
             11432,
-            114310,
-            114311,
             11435
         ],
         "talents": [

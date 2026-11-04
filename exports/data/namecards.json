@@ -2928,5 +2928,55 @@
         ],
         "rankLevel": 4,
         "materialType": "MATERIAL_NAMECARD"
+    },
+    "210299": {
+        "nameTextMapHash": 470311988,
+        "icon": "UI_NameCardIcon_Mitya",
+        "picPath": [
+            "UI_NameCardPic_Mitya_Alpha",
+            "UI_NameCardPic_Mitya_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
+    },
+    "210300": {
+        "nameTextMapHash": 863888780,
+        "icon": "UI_NameCardIcon_Valeriy",
+        "picPath": [
+            "UI_NameCardPic_Valeriy_Alpha",
+            "UI_NameCardPic_Valeriy_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
+    },
+    "210301": {
+        "nameTextMapHash": 1168632212,
+        "icon": "UI_NameCardIcon_Snezhnaya2",
+        "picPath": [
+            "UI_NameCardPic_Snezhnaya2_Alpha",
+            "UI_NameCardPic_Snezhnaya2_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
+    },
+    "210302": {
+        "nameTextMapHash": 3897528532,
+        "icon": "UI_NameCardIcon_Tps2",
+        "picPath": [
+            "UI_NameCardPic_Tps2_Alpha",
+            "UI_NameCardPic_Tps2_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
+    },
+    "210303": {
+        "nameTextMapHash": 4181499052,
+        "icon": "UI_NameCardIcon_Bp54",
+        "picPath": [
+            "UI_NameCardPic_Bp54_Alpha",
+            "UI_NameCardPic_Bp54_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
     }
 }

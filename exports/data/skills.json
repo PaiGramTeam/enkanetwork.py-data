@@ -2924,6 +2924,31 @@
         "skillIcon": "Skill_E_MarionetteNew_01",
         "proudSkillGroupId": 13339
     },
+    "11361": {
+        "nameTextMapHash": 4262962325,
+        "skillIcon": "Skill_A_Catalyst_MD",
+        "proudSkillGroupId": 13631
+    },
+    "11362": {
+        "nameTextMapHash": 3660489765,
+        "skillIcon": "Skill_S_Mitya_01",
+        "proudSkillGroupId": 13632
+    },
+    "11363": {
+        "nameTextMapHash": 3399400677,
+        "skillIcon": "Skill_S_Mitya_02",
+        "proudSkillGroupId": 0
+    },
+    "11364": {
+        "nameTextMapHash": 3495647421,
+        "skillIcon": "Skill_E_Mitya_01",
+        "proudSkillGroupId": 13639
+    },
+    "11365": {
+        "nameTextMapHash": 2228254069,
+        "skillIcon": "Skill_S_Mitya_03",
+        "proudSkillGroupId": 0
+    },
     "11401": {
         "nameTextMapHash": 2999359621,
         "skillIcon": "Skill_A_Catalyst_MD",
@@ -3007,6 +3032,11 @@
     "114312": {
         "nameTextMapHash": 2200631349,
         "skillIcon": "Skill_S_Vesna_08",
+        "proudSkillGroupId": 0
+    },
+    "114313": {
+        "nameTextMapHash": 2162428229,
+        "skillIcon": "Skill_S_Vesna_07",
         "proudSkillGroupId": 0
     },
     "11481": {
@@ -3097,6 +3127,21 @@
     "11353": {
         "nameTextMapHash": 262168917,
         "skillIcon": "Skill_TPS_Shoot_E_Elect_Chain",
+        "proudSkillGroupId": 0
+    },
+    "11354": {
+        "nameTextMapHash": 1134923013,
+        "skillIcon": "Skill_TPS_Shoot_A_Shotshell",
+        "proudSkillGroupId": 0
+    },
+    "11356": {
+        "nameTextMapHash": 3403367437,
+        "skillIcon": "Skill_A_02",
+        "proudSkillGroupId": 0
+    },
+    "11357": {
+        "nameTextMapHash": 1024145613,
+        "skillIcon": "Skill_TPS_Shoot_E_Shotshell_Fire",
         "proudSkillGroupId": 0
     },
     "11358": {
@@ -3208,6 +3253,21 @@
         "nameTextMapHash": 2526862789,
         "skillIcon": "Skill_E_Olorun_03",
         "proudSkillGroupId": 0
+    },
+    "30601": {
+        "nameTextMapHash": 2725762197,
+        "skillIcon": "Skill_A_01",
+        "proudSkillGroupId": 13731
+    },
+    "30602": {
+        "nameTextMapHash": 1792520365,
+        "skillIcon": "Skill_S_Valeriy_01",
+        "proudSkillGroupId": 13732
+    },
+    "30605": {
+        "nameTextMapHash": 1791908101,
+        "skillIcon": "Skill_E_Valeriy_01",
+        "proudSkillGroupId": 13739
     },
     "20001": {
         "nameTextMapHash": 1936482797,
@@ -4539,6 +4599,21 @@
         "skillIcon": "Skill_E_Lohen_01",
         "proudSkillGroupId": 0
     },
+    "20667": {
+        "nameTextMapHash": 1024762261,
+        "skillIcon": "Btn_IceCraftedPickaxe_Dig",
+        "proudSkillGroupId": 0
+    },
+    "20668": {
+        "nameTextMapHash": 1369345037,
+        "skillIcon": "Btn_IceCraftedPickaxe_Hit",
+        "proudSkillGroupId": 0
+    },
+    "20669": {
+        "nameTextMapHash": 2586777997,
+        "skillIcon": "Btn_IceCraftedPickaxe_Throw",
+        "proudSkillGroupId": 0
+    },
     "20671": {
         "nameTextMapHash": 3365693445,
         "skillIcon": "Skill_Butterfly_Throw_Icon",
@@ -4624,9 +4699,44 @@
         "skillIcon": "Skill_Rabbit_Throw_Icon",
         "proudSkillGroupId": 0
     },
+    "20691": {
+        "nameTextMapHash": 3997927901,
+        "skillIcon": "Btn_SGSkill_Burst",
+        "proudSkillGroupId": 0
+    },
+    "20692": {
+        "nameTextMapHash": 2563227941,
+        "skillIcon": "Skill_MusicalNote_Throw_Icon",
+        "proudSkillGroupId": 0
+    },
+    "20701": {
+        "nameTextMapHash": 626775165,
+        "skillIcon": "Skill_TPS_Shoot_A_Shotshell",
+        "proudSkillGroupId": 0
+    },
+    "20703": {
+        "nameTextMapHash": 1778990165,
+        "skillIcon": "Skill_TPS_Shoot_E_Switch_RockCurtain",
+        "proudSkillGroupId": 0
+    },
+    "20704": {
+        "nameTextMapHash": 3129139437,
+        "skillIcon": "Skill_TPS_Shoot_A_RockCurtain",
+        "proudSkillGroupId": 0
+    },
     "20689": {
         "nameTextMapHash": 4236159309,
         "skillIcon": "Skill_TPS_Shoot_A_Bullet",
+        "proudSkillGroupId": 0
+    },
+    "20712": {
+        "nameTextMapHash": 3710012445,
+        "skillIcon": "Skill_S_Mavuika_04",
+        "proudSkillGroupId": 0
+    },
+    "20713": {
+        "nameTextMapHash": 1268222197,
+        "skillIcon": "Btn_Fishing_Exit",
         "proudSkillGroupId": 0
     },
     "10384": {
@@ -5422,6 +5532,16 @@
     "5133010": {
         "nameTextMapHash": 2355116093,
         "skillIcon": "Skill_A_04",
+        "proudSkillGroupId": 0
+    },
+    "5136010": {
+        "nameTextMapHash": 3024434629,
+        "skillIcon": "Skill_A_Catalyst_MD",
+        "proudSkillGroupId": 0
+    },
+    "5137010": {
+        "nameTextMapHash": 1402786077,
+        "skillIcon": "Skill_A_01",
         "proudSkillGroupId": 0
     },
     "5140010": {

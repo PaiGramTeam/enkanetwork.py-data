@@ -1331,6 +1331,12 @@
         "awakenIcon": "UI_EquipIcon_Catalyst_Bludnye_Awaken",
         "rankLevel": 5
     },
+    "14525": {
+        "nameTextMapHash": 4206156163,
+        "icon": "UI_EquipIcon_Catalyst_Chernaya",
+        "awakenIcon": "UI_EquipIcon_Catalyst_Chernaya_Awaken",
+        "rankLevel": 5
+    },
     "15101": {
         "nameTextMapHash": 3600623979,
         "icon": "UI_EquipIcon_Bow_Hunters",

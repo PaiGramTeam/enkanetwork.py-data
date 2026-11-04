@@ -2951,6 +2951,54 @@
         "nameTextMapHash": 358232249,
         "icon": "UI_Talent_S_MarionetteNew_04"
     },
+    "1361": {
+        "nameTextMapHash": 2512496769,
+        "icon": "UI_Talent_S_Mitya_01"
+    },
+    "1362": {
+        "nameTextMapHash": 3812665457,
+        "icon": "UI_Talent_S_Mitya_02"
+    },
+    "1363": {
+        "nameTextMapHash": 3885297993,
+        "icon": "UI_Talent_U_Mitya_01"
+    },
+    "1364": {
+        "nameTextMapHash": 3957927105,
+        "icon": "UI_Talent_S_Mitya_03"
+    },
+    "1365": {
+        "nameTextMapHash": 820561177,
+        "icon": "UI_Talent_U_Mitya_02"
+    },
+    "1366": {
+        "nameTextMapHash": 3249651057,
+        "icon": "UI_Talent_S_Mitya_04"
+    },
+    "1371": {
+        "nameTextMapHash": 3182588369,
+        "icon": "UI_Talent_S_Valeriy_01"
+    },
+    "1372": {
+        "nameTextMapHash": 1974473105,
+        "icon": "UI_Talent_S_Valeriy_02"
+    },
+    "1373": {
+        "nameTextMapHash": 1998262609,
+        "icon": "UI_Talent_U_Valeriy_01"
+    },
+    "1374": {
+        "nameTextMapHash": 3747031521,
+        "icon": "UI_Talent_S_Valeriy_03"
+    },
+    "1375": {
+        "nameTextMapHash": 3880967593,
+        "icon": "UI_Talent_U_Valeriy_02"
+    },
+    "1376": {
+        "nameTextMapHash": 3045192713,
+        "icon": "UI_Talent_S_Valeriy_04"
+    },
     "1431": {
         "nameTextMapHash": 2587388017,
         "icon": "UI_Talent_S_Vesna_01"
