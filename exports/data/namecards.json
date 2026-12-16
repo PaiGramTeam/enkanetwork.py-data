@@ -2978,5 +2978,35 @@
         ],
         "rankLevel": 4,
         "materialType": "MATERIAL_NAMECARD"
+    },
+    "210304": {
+        "nameTextMapHash": 1007961532,
+        "icon": "UI_NameCardIcon_Anastasya",
+        "picPath": [
+            "UI_NameCardPic_Anastasya_Alpha",
+            "UI_NameCardPic_Anastasya_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
+    },
+    "210305": {
+        "nameTextMapHash": 4094167260,
+        "icon": "UI_NameCardIcon_Danica",
+        "picPath": [
+            "UI_NameCardPic_Danica_Alpha",
+            "UI_NameCardPic_Danica_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
+    },
+    "210306": {
+        "nameTextMapHash": 3704419444,
+        "icon": "UI_NameCardIcon_Bp55",
+        "picPath": [
+            "UI_NameCardPic_Bp55_Alpha",
+            "UI_NameCardPic_Bp55_P"
+        ],
+        "rankLevel": 4,
+        "materialType": "MATERIAL_NAMECARD"
     }
 }

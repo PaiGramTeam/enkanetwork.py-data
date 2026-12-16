@@ -3023,6 +3023,30 @@
         "nameTextMapHash": 3402668417,
         "icon": "UI_Talent_S_Vesna_04"
     },
+    "1471": {
+        "nameTextMapHash": 2976425433,
+        "icon": "UI_Talent_S_Danica_01"
+    },
+    "1472": {
+        "nameTextMapHash": 1964649961,
+        "icon": "UI_Talent_S_Danica_02"
+    },
+    "1473": {
+        "nameTextMapHash": 3506604049,
+        "icon": "UI_Talent_U_Danica_02"
+    },
+    "1474": {
+        "nameTextMapHash": 3126693297,
+        "icon": "UI_Talent_S_Danica_03"
+    },
+    "1475": {
+        "nameTextMapHash": 419084729,
+        "icon": "UI_Talent_U_Danica_01"
+    },
+    "1476": {
+        "nameTextMapHash": 3269164273,
+        "icon": "UI_Talent_S_Danica_04"
+    },
     "1481": {
         "nameTextMapHash": 183126473,
         "icon": "UI_Talent_S_Alyosha_01"
@@ -3046,6 +3070,30 @@
     "1486": {
         "nameTextMapHash": 4069403881,
         "icon": "UI_Talent_S_Alyosha_04"
+    },
+    "1491": {
+        "nameTextMapHash": 2483268881,
+        "icon": "UI_Talent_S_Anastasya_01"
+    },
+    "1492": {
+        "nameTextMapHash": 13764889,
+        "icon": "UI_Talent_S_Anastasya_02"
+    },
+    "1493": {
+        "nameTextMapHash": 4157251889,
+        "icon": "UI_Talent_U_Anastasya_01"
+    },
+    "1494": {
+        "nameTextMapHash": 2798102921,
+        "icon": "UI_Talent_S_Anastasya_03"
+    },
+    "1495": {
+        "nameTextMapHash": 3044298161,
+        "icon": "UI_Talent_U_Anastasya_02"
+    },
+    "1496": {
+        "nameTextMapHash": 82908545,
+        "icon": "UI_Talent_S_Anastasya_04"
     },
     "1501": {
         "nameTextMapHash": 506551577,

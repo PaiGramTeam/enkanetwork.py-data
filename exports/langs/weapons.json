@@ -1733,6 +1733,23 @@
         "TR": "Kefaret Kılıcı",
         "VI": "Nhát Chém Cứu Rỗi"
     },
+    "986027107": {
+        "CHS": "炎烈狮牙",
+        "CHT": "炎烈獅牙",
+        "DE": "Flammender Löwenzahn",
+        "EN": "Blazing Lionfang",
+        "ES": "Colmillo Leoardiente",
+        "FR": "Croc-de-lion flamboyant",
+        "ID": "Blazing Lionfang",
+        "IT": "Zanna leonina ardente",
+        "JP": "炎烈獅牙",
+        "KR": "라이언의 열정",
+        "PT": "Presa do Leão Ardente",
+        "RU": "Пламенный клык льва",
+        "TH": "Blazing Lionfang",
+        "TR": "Alevli Aslandiş",
+        "VI": "Nanh Sư Tử Rực Lửa"
+    },
     "1089949747": {
         "CHS": "天空之傲",
         "CHT": "天空之傲",
@@ -1987,6 +2004,23 @@
         "TH": "A Teaspoon of Transcendence",
         "TR": "Bir Kaşık Üstünlük",
         "VI": "Muỗng Trà Siêu Việt"
+    },
+    "86159539": {
+        "CHS": "春潮",
+        "CHT": "春潮",
+        "DE": "Frühlingsflut",
+        "EN": "Torrents of Spring",
+        "ES": "Marea de la Primavera",
+        "FR": "Torrents de printemps",
+        "ID": "Torrents of Spring",
+        "IT": "Torrenti primaverili",
+        "JP": "春の水",
+        "KR": "봄의 파도",
+        "PT": "Maré da Primavera",
+        "RU": "Вешнее половодье",
+        "TH": "Torrents of Spring",
+        "TR": "İlkbahar Selleri",
+        "VI": "Thủy Triều Mùa Xuân"
     },
     "2796697027": {
         "CHS": "新手长枪",
@@ -4707,6 +4741,23 @@
         "TH": "Golden Frostbound Oath",
         "TR": "Altuni Buzul Yemin",
         "VI": "Lời Thề Vàng Sương Giá"
+    },
+    "405838867": {
+        "CHS": "银昼",
+        "CHT": "銀晝",
+        "DE": "Silberlicht",
+        "EN": "Silverdawn",
+        "ES": "Alba Argéntea",
+        "FR": "Aube d'argent",
+        "ID": "Silverdawn",
+        "IT": "Alba argentea",
+        "JP": "白銀の夜明け",
+        "KR": "은빛 백야",
+        "PT": "Aurora Prateada",
+        "RU": "Серебряный рассвет",
+        "TH": "Silverdawn",
+        "TR": "Gümüş Şafak",
+        "VI": "Ngày Bạc"
     },
     "4137694339": {
         "CHS": "(test)竿测试",

@@ -3039,6 +3039,31 @@
         "skillIcon": "Skill_S_Vesna_07",
         "proudSkillGroupId": 0
     },
+    "11471": {
+        "nameTextMapHash": 1441102205,
+        "skillIcon": "Skill_A_04",
+        "proudSkillGroupId": 14731
+    },
+    "11472": {
+        "nameTextMapHash": 3429938205,
+        "skillIcon": "Skill_S_Danica_01",
+        "proudSkillGroupId": 14732
+    },
+    "11473": {
+        "nameTextMapHash": 4190018597,
+        "skillIcon": "Skill_S_Danica_02",
+        "proudSkillGroupId": 0
+    },
+    "11474": {
+        "nameTextMapHash": 1830433877,
+        "skillIcon": "Skill_S_Danica_03",
+        "proudSkillGroupId": 0
+    },
+    "11475": {
+        "nameTextMapHash": 2463881709,
+        "skillIcon": "Skill_E_Danica_01",
+        "proudSkillGroupId": 14739
+    },
     "11481": {
         "nameTextMapHash": 2910839845,
         "skillIcon": "Skill_A_03",
@@ -3053,6 +3078,51 @@
         "nameTextMapHash": 230347061,
         "skillIcon": "Skill_E_Alyosha_01",
         "proudSkillGroupId": 14839
+    },
+    "11491": {
+        "nameTextMapHash": 1568818573,
+        "skillIcon": "Skill_A_02",
+        "proudSkillGroupId": 14931
+    },
+    "11492": {
+        "nameTextMapHash": 2332780669,
+        "skillIcon": "Skill_S_Anastasya_01",
+        "proudSkillGroupId": 14932
+    },
+    "11493": {
+        "nameTextMapHash": 2334561749,
+        "skillIcon": "Skill_A_02",
+        "proudSkillGroupId": 0
+    },
+    "11494": {
+        "nameTextMapHash": 3467087125,
+        "skillIcon": "Skill_S_Anastasya_02",
+        "proudSkillGroupId": 0
+    },
+    "11495": {
+        "nameTextMapHash": 3028340901,
+        "skillIcon": "Skill_E_Anastasya_01",
+        "proudSkillGroupId": 14939
+    },
+    "11496": {
+        "nameTextMapHash": 1107907717,
+        "skillIcon": "Skill_E_Anastasya_02",
+        "proudSkillGroupId": 0
+    },
+    "11497": {
+        "nameTextMapHash": 2564517045,
+        "skillIcon": "Skill_E_Anastasya_01",
+        "proudSkillGroupId": 0
+    },
+    "11498": {
+        "nameTextMapHash": 962308293,
+        "skillIcon": "Skill_S_Anastasya_04",
+        "proudSkillGroupId": 0
+    },
+    "11499": {
+        "nameTextMapHash": 4060775685,
+        "skillIcon": "Skill_S_Anastasya_03",
+        "proudSkillGroupId": 0
     },
     "11501": {
         "nameTextMapHash": 3863914893,
@@ -4709,6 +4779,11 @@
         "skillIcon": "Skill_MusicalNote_Throw_Icon",
         "proudSkillGroupId": 0
     },
+    "20695": {
+        "nameTextMapHash": 3903077829,
+        "skillIcon": "Skill_Chessman_Throw_Icon",
+        "proudSkillGroupId": 0
+    },
     "20701": {
         "nameTextMapHash": 626775165,
         "skillIcon": "Skill_TPS_Shoot_A_Shotshell",
@@ -5554,9 +5629,19 @@
         "skillIcon": "Skill_A_01",
         "proudSkillGroupId": 0
     },
+    "5147010": {
+        "nameTextMapHash": 2058726701,
+        "skillIcon": "Skill_A_04",
+        "proudSkillGroupId": 0
+    },
     "5148010": {
         "nameTextMapHash": 1141236917,
         "skillIcon": "Skill_A_03",
+        "proudSkillGroupId": 0
+    },
+    "5149010": {
+        "nameTextMapHash": 4090389965,
+        "skillIcon": "Skill_A_02",
         "proudSkillGroupId": 0
     },
     "5150010": {
@@ -5566,7 +5651,7 @@
     },
     "20705": {
         "nameTextMapHash": 1972143149,
-        "skillIcon": "Skill_S_Mitya_01",
+        "skillIcon": "Skill_TPS_Shoot_A_SniperRifle",
         "proudSkillGroupId": 0
     },
     "20707": {
@@ -5576,7 +5661,7 @@
     },
     "20708": {
         "nameTextMapHash": 3600493613,
-        "skillIcon": "Skill_S_Odette_02",
+        "skillIcon": "Skill_TPS_Shoot_E_SniperRifle_LockTarget",
         "proudSkillGroupId": 0
     }
 }

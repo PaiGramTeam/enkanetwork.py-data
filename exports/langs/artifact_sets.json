@@ -1256,5 +1256,39 @@
         "TH": "Heart of the Furnace",
         "TR": "Ocağın Kalbi",
         "VI": "Trái Tim Lửa Nung"
+    },
+    "4241106419": {
+        "CHS": "肇史之遗",
+        "CHT": "肇史之遺",
+        "DE": "Vermächtnis des Ursprungs",
+        "EN": "Epochal Advent",
+        "ES": "Advenimiento de una Época",
+        "FR": "Avènement historique",
+        "ID": "Epochal Advent",
+        "IT": "Avvento epocale",
+        "JP": "創始の遺物",
+        "KR": "창세의 유물",
+        "PT": "Legado Histórico",
+        "RU": "Эпохальное пришествие",
+        "TH": "Epochal Advent",
+        "TR": "Yeni Çağın Doğuşu",
+        "VI": "Buổi Đầu Của Lịch Sử"
+    },
+    "3387336963": {
+        "CHS": "遥天奉翠华引",
+        "CHT": "遙天奉翠華引",
+        "DE": "Ferner Himmelsglanz",
+        "EN": "Empyrean Sojourn",
+        "ES": "Travesía Empírea",
+        "FR": "Séjour empyréen",
+        "ID": "Empyrean Sojourn",
+        "IT": "Soggiorno empireo",
+        "JP": "遥天奉翠華引",
+        "KR": "옥빛 하늘 노래",
+        "PT": "Horizonte Esmeralda",
+        "RU": "Эмпирейское бытие",
+        "TH": "Empyrean Sojourn",
+        "TR": "Gök Kubbeye Ziyaret",
+        "VI": "Phụng Trời Dẫn Ngọc"
     }
 }

@@ -2981,6 +2981,26 @@
             1436
         ]
     },
+    "10000147": {
+        "nameTextMapHash": 2044438002,
+        "iconName": "UI_AvatarIcon_Danica",
+        "sideIconName": "UI_AvatarIcon_Side_Danica",
+        "qualityType": "QUALITY_ORANGE",
+        "costElemType": "Electric",
+        "skills": [
+            11471,
+            11472,
+            11475
+        ],
+        "talents": [
+            1471,
+            1472,
+            1473,
+            1474,
+            1475,
+            1476
+        ]
+    },
     "10000148": {
         "nameTextMapHash": 2727450010,
         "iconName": "UI_AvatarIcon_Alyosha",
@@ -2999,6 +3019,26 @@
             1484,
             1485,
             1486
+        ]
+    },
+    "10000149": {
+        "nameTextMapHash": 618784050,
+        "iconName": "UI_AvatarIcon_Anastasya",
+        "sideIconName": "UI_AvatarIcon_Side_Anastasya",
+        "qualityType": "QUALITY_ORANGE",
+        "costElemType": "Ice",
+        "skills": [
+            11491,
+            11492,
+            11495
+        ],
+        "talents": [
+            1491,
+            1492,
+            1493,
+            1494,
+            1495,
+            1496
         ]
     },
     "10000150": {

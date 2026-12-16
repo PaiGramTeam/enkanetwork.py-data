@@ -611,6 +611,12 @@
         "awakenIcon": "UI_EquipIcon_Claymore_GlintstoneClaymore_Awaken",
         "rankLevel": 4
     },
+    "12438": {
+        "nameTextMapHash": 986027107,
+        "icon": "UI_EquipIcon_Claymore_NatlanEventVennessa",
+        "awakenIcon": "UI_EquipIcon_Claymore_NatlanEventVennessa_Awaken",
+        "rankLevel": 4
+    },
     "12501": {
         "nameTextMapHash": 1089949747,
         "icon": "UI_EquipIcon_Claymore_Dvalin",
@@ -699,6 +705,12 @@
         "nameTextMapHash": 3034568739,
         "icon": "UI_EquipIcon_Claymore_CrystallineSword",
         "awakenIcon": "UI_EquipIcon_Claymore_CrystallineSword_Awaken",
+        "rankLevel": 5
+    },
+    "12517": {
+        "nameTextMapHash": 86159539,
+        "icon": "UI_EquipIcon_Claymore_Anchor",
+        "awakenIcon": "UI_EquipIcon_Claymore_Anchor_Awaken",
         "rankLevel": 5
     },
     "13101": {
@@ -1659,6 +1671,12 @@
         "nameTextMapHash": 2250670211,
         "icon": "UI_EquipIcon_Bow_Alkonost",
         "awakenIcon": "UI_EquipIcon_Bow_Alkonost_Awaken",
+        "rankLevel": 5
+    },
+    "15517": {
+        "nameTextMapHash": 405838867,
+        "icon": "UI_EquipIcon_Bow_Ullr",
+        "awakenIcon": "UI_EquipIcon_Bow_Ullr_Awaken",
         "rankLevel": 5
     },
     "20001": {
